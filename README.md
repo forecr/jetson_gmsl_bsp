@@ -45,13 +45,14 @@ BSP packages for 4 and 8 channel GMSL board based forecr products
 
 ![alt](images/FORECR_DSADDON_GMSL_AGX_8CH_REV20.png)
 
-> Driver version 1.4.4.
+> Driver version 1.4.4. On RAIBOARD-ORNX and MILBOARD-ORNX carriers only deserializer A is routed to the module, so 4 GMSL inputs (Link A-D of deserializer A) are available; the package selects the matching overlay automatically during installation.
 
 <table>
   <thead>
     <tr>
       <th align="center">JetPack Version</th>
       <th align="center">AGX Orin</th>
+      <th align="center">RAIBOARD-ORNX / MILBOARD-ORNX</th>
       <th align="center">Thor</th>
     </tr>
   </thead>
@@ -59,101 +60,121 @@ BSP packages for 4 and 8 channel GMSL board based forecr products
     <tr>
       <td align="center"><b>7.2.1</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-L4T39.2.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T39.2.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center"><a href="releases/thor/stereolabs-forecr-agx-8ch-gmsl-for-thor_1.4.4-L4T39.2.0+hdrfix_arm64.deb">⬇ Download</a></td>
     </tr>
     <tr>
       <td align="center"><b>7.2.1 RT</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-rt-L4T39.2.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T39.2.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center"><a href="releases/thor/stereolabs-forecr-agx-8ch-gmsl-for-thor_1.4.4-rt-L4T39.2.0+hdrfix_arm64.deb">⬇ Download</a></td>
     </tr>
     <tr>
       <td align="center"><b>7.2</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-L4T39.2.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T39.2.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center"><a href="releases/thor/stereolabs-forecr-agx-8ch-gmsl-for-thor_1.4.4-L4T39.2.0+hdrfix_arm64.deb">⬇ Download</a></td>
     </tr>
     <tr>
       <td align="center"><b>7.2 RT</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-rt-L4T39.2.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T39.2.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center"><a href="releases/thor/stereolabs-forecr-agx-8ch-gmsl-for-thor_1.4.4-rt-L4T39.2.0+hdrfix_arm64.deb">⬇ Download</a></td>
     </tr>
     <tr>
       <td align="center"><b>7.1</b></td>
+      <td align="center">—</td>
       <td align="center">—</td>
       <td align="center"><a href="releases/thor/stereolabs-forecr-agx-8ch-gmsl-for-thor_1.4.4-L4T38.4.1+hdrfix_arm64.deb">⬇ Download</a></td>
     </tr>
     <tr>
       <td align="center"><b>7.1 RT</b></td>
       <td align="center">—</td>
+      <td align="center">—</td>
       <td align="center"><a href="releases/thor/stereolabs-forecr-agx-8ch-gmsl-for-thor_1.4.4-rt-L4T38.4.1+hdrfix_arm64.deb">⬇ Download</a></td>
     </tr>
     <tr>
       <td align="center"><b>7.0</b></td>
+      <td align="center">—</td>
       <td align="center">—</td>
       <td align="center"><a href="releases/thor/stereolabs-forecr-agx-8ch-gmsl-for-thor_1.4.4-L4T38.2.1+hdrfix_arm64.deb">⬇ Download</a></td>
     </tr>
     <tr>
       <td align="center"><b>7.0 RT</b></td>
       <td align="center">—</td>
+      <td align="center">—</td>
       <td align="center"><a href="releases/thor/stereolabs-forecr-agx-8ch-gmsl-for-thor_1.4.4-rt-L4T38.2.1+hdrfix_arm64.deb">⬇ Download</a></td>
     </tr>
     <tr>
       <td align="center"><b>6.2.3</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-L4T36.5.2+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T36.5.2+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td align="center"><b>6.2.3 RT</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-rt-L4T36.5.2+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T36.5.2+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td align="center"><b>6.2.2</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-L4T36.5.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T36.5.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td align="center"><b>6.2.2 RT</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-rt-L4T36.5.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T36.5.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td align="center"><b>6.2.1</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-L4T36.4.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T36.4.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td align="center"><b>6.2.1 RT</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-rt-L4T36.4.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T36.4.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td align="center"><b>6.2</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-L4T36.4.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T36.4.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td align="center"><b>6.2 RT</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-rt-L4T36.4.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T36.4.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td align="center"><b>6.1</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-L4T36.4.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T36.4.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td align="center"><b>6.1 RT</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-rt-L4T36.4.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T36.4.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td align="center"><b>6.0</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-L4T36.3.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T36.3.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td align="center"><b>6.0 RT</b></td>
       <td align="center"><a href="releases/agx/stereolabs-forecr-agx-8ch-gmsl-for-agx_1.4.4-rt-L4T36.3.0+hdrfix_arm64.deb">⬇ Download</a></td>
+      <td align="center"><a href="releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T36.3.0+hdrfix.rai_arm64.deb">⬇ Download</a></td>
       <td align="center">—</td>
     </tr>
   </tbody>
