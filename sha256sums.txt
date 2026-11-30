@@ -134,3 +134,13 @@ f40231c13e16e369ae4202f0e992528fb562649667c69f0147eaa1ff4aa2b8bd  ./releases/agx
 47288fa904ac2dd3e5753f5eca775d0c9a002d78a8c1a66dbe02cf0cb45323e5  ./releases/agx/stereolabs-forecr-thrmax-8ch-gmsl-for-agx_1.4.4-rt-L4T36.5.0+hdrfix_arm64.deb
 e523d67b60c05f94516a72da8d195b36b023b837ce59e196fbe1dc800cbef7d0  ./releases/agx/stereolabs-forecr-thrmax-8ch-gmsl-for-agx_1.4.4-rt-L4T36.5.2+hdrfix_arm64.deb
 4290cc2a684593dc763682d452731f09d8008975b4fa871b1056c42d437760c8  ./releases/agx/stereolabs-forecr-thrmax-8ch-gmsl-for-agx_1.4.4-rt-L4T39.2.0+hdrfix_arm64.deb
+a66316dfc4ff3304a47e26f10aabab3f19be831d37a8f7e31e27e0dab98ff95b  ./releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T36.3.0+hdrfix.rai_arm64.deb
+be5976a8437b03f9d21d78f82b84baa9f5359cf3a49017ae6268c99dc6db6cf8  ./releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T36.4.0+hdrfix.rai_arm64.deb
+1c1ecdff4d4d1ec6c2fdee13125cc77a5cfbee61701b53c50f94c155317d0374  ./releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T36.5.0+hdrfix.rai_arm64.deb
+be82108bf3b624840ce25eca602856cee91646beb4d447cf14cf44fa6c0009de  ./releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T36.5.2+hdrfix.rai_arm64.deb
+9784e6fd2d44026093c80bb0f88cda2aa9b78330f3c7e189abae8e27c5ef8318  ./releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-L4T39.2.0+hdrfix.rai_arm64.deb
+448718acf937180e104a04d83084341a7f3734df4b437cdf457cecc602aca3dd  ./releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T36.3.0+hdrfix.rai_arm64.deb
+4e0a4113bb5d3dd64b8ae4822647b756c24b32d36258a98b7a7f881fcf7d00f1  ./releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T36.4.0+hdrfix.rai_arm64.deb
+9e3a9323889802b2207596ab057e3a98b4e3663353e507b729e01d734c7f6372  ./releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T36.5.0+hdrfix.rai_arm64.deb
+2f233e41e629acd4807c4f257cd365140c97d426f520b71aa95861203b69a2f4  ./releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T36.5.2+hdrfix.rai_arm64.deb
+3a3d0da17ba05ae7333ead945f765bdc285320ac4882b006c9656bf329689ce8  ./releases/ornx/stereolabs-forecr-agx-8ch-gmsl-for-ornx_1.4.4-rt-L4T39.2.0+hdrfix.rai_arm64.deb
